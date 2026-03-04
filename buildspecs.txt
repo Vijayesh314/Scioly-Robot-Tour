@@ -1,0 +1,4 @@
+motor_bottom_height = 30 − 12.5
+motor_bottom_height = 17.5 mm
+motor_mount_height = 17.5 − 5
+motor_mount_height = 12.5 mm above base plate
