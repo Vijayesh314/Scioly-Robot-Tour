@@ -1,0 +1,4 @@
+motor_body_diameter = 25 mm
+motor_length = 61.5 mm
+shaft_diameter = 4 mm
+weight = 67.4 g
